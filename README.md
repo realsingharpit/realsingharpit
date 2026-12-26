@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, main hoon Arpit Singh
 
-<!--
-**realsingharpit/realsingharpit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔍 Har cheez ki asli sachai, data aur sources ke saath
 
-Here are some ideas to get you started:
+Education, colleges, degrees, jobs, money, technology — aur wo har system jo aapki zindagi ko chup-chaap affect karta hai.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sirf sachai nahi, **solutions bhi** — sahi jaankari, kaam ke solutions aur behtar faisle ki samajh.
+
+---
+
+📱 **Daily new Short video** — roz ek nayi jaankari, naya fact, kaam ki baat
+
+🎬 **Weekly new documentary** — har hafte ek lambi documentary, sources ke saath
+
+---
+
+### 🔗 Yahan milega
+
+- ▶️ YouTube: @RealArpitSingh (https://www.youtube.com/@RealArpitSingh)
+- 📌 Video sources: Sources repository (https://github.com/realsingharpit/Sources)
+
+---
+
+⭐ Har video ke sources yahin GitHub par milte hain, taaki aap khud check kar saken.
